@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Wicket Call Fix | Official</title>
+
+<!-- Meta Pixel -->
+<script>
+!function(f,b,e,v,n,t,s)
+{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+if(!f._fbq)f._fbq=n;
+n.push=n;n.loaded=!0;n.version='2.0';
+n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];
+s.parentNode.insertBefore(t,s)}
+(window,document,'script',
+'https://connect.facebook.net/en_US/fbevents.js');
+
+fbq('init','1208421105216350');
+fbq('track','PageView');
+</script>
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+
+body{
+font-family:Arial,sans-serif;
+background:radial-gradient(circle at top,#172d4b,#060b14 65%);
+color:#fff;
+min-height:100vh;
+display:flex;
+align-items:center;
+justify-content:center;
+padding:20px;
+}
+
+.container{
+width:100%;
+max-width:450px;
+background:linear-gradient(145deg,#14243b,#0b1423);
+border:1px solid #29415e;
+border-radius:25px;
+padding:32px 23px;
+text-align:center;
+box-shadow:0 20px 60px #0009;
+}
+
+.logo{
+height:100px;
+width:100px;
+border-radius:25px;
+margin:0 auto 22px;
+display:flex;
+align-items:center;
+justify-content:center;
+font-size:35px;
+font-weight:900;
+background:linear-gradient(135deg,#00d5ff,#006eff);
+box-shadow:0 8px 30px #008cff55;
+}
+
+h1{
+font-size:29px;
+letter-spacing:1px;
+margin-bottom:12px;
+}
+
+.subtitle{
+color:#bdcbe0;
+font-size:15px;
+line-height:1.7;
+margin-bottom:22px;
+}
+
+.free{
+display:inline-block;
+padding:11px 24px;
+border:1px solid #16df9f;
+color:#20e9a8;
+border-radius:30px;
+font-weight:bold;
+margin-bottom:25px;
+}
+
+.features{
+background:#ffffff0b;
+padding:20px;
+border-radius:15px;
+text-align:left;
+line-height:2.5;
+margin-bottom:25px;
+color:#e6edf7;
+}
+
+.features span{
+color:#18e6a4;
+margin-right:10px;
+}
+
+.join{
+display:block;
+text-decoration:none;
+color:#fff;
+font-size:18px;
+font-weight:bold;
+padding:18px;
+border-radius:13px;
+background:linear-gradient(90deg,#00baff,#086eff);
+box-shadow:0 8px 25px #007bff55;
+}
+
+.join:active{
+transform:scale(.97);
+}
+
+.note{
+font-size:12px;
+line-height:1.7;
+color:#94a6bd;
+margin-top:20px;
+}
+
+.footer{
+border-top:1px solid #ffffff18;
+margin-top:25px;
+padding-top:18px;
+font-size:12px;
+color:#74859b;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<div class="logo">WCF</div>
+
+<h1>WICKET CALL FIX</h1>
+
+<p class="subtitle">
+Welcome to our official Telegram community.
+Get the latest cricket updates and information.
+</p>
+
+<div class="free">
+✦ 100% FREE JOINING ✦
+</div>
+
+<div class="features">
+<p><span>✔</span> Free Telegram Membership</p>
+<p><span>✔</span> Cricket Updates</p>
+<p><span>✔</span> Match Information</p>
+<p><span>✔</span> No Joining Charges</p>
+</div>
+
+<a class="join"
+href="https://t.me/+9qy16u2uzVgyYTU1"
+onclick="trackJoin(event)">
+✈ JOIN TELEGRAM NOW
+</a>
+
+<p class="note">
+Free to join. No payment required.
+Participate responsibly.
+</p>
+
+<div class="footer">
+© 2026 WICKET CALL FIX
+<br>All Rights Reserved.
+</div>
+
+</div>
+
+<script>
+function trackJoin(event){
+event.preventDefault();
+
+const link=event.currentTarget.href;
+
+if(typeof fbq==='function'){
+fbq('track','Contact');
+}
+
+setTimeout(function(){
+window.location.href=link;
+},500);
+}
+</script>
+
+</body>
+</html>
